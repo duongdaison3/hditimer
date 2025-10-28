@@ -1,0 +1,5 @@
+{
+  "name": "Exam Timer Pro",
+  "description": "A professional exam timer to simulate test conditions for exams like IELTS, TOEIC, TOEFL, and Cambridge. Features customizable sections, audio playback for listening tests, and a clean, modern interface with a countdown timer.",
+  "requestFramePermissions": []
+}
